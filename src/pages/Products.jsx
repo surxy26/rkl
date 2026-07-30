@@ -10,40 +10,81 @@ function Products() {
         <>
             <Navbar />
 
-            <section className="pt-36 pb-20 bg-green-700 text-white">
+            {/* Hero Section */}
+            <section
+                className="pt-36 pb-24 text-white bg-cover bg-center relative"
+                style={{
+                    backgroundImage:
+                        "url(https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600&auto=format&fit=crop)",
+                }}
+            >
 
-                <div className="max-w-7xl mx-auto px-6">
+                {/* Dark Overlay */}
+                <div className="absolute inset-0 bg-black/65"></div>
 
-                    <h1 className="text-6xl font-black">
+                {/* Content */}
+                <div className="relative max-w-7xl mx-auto px-6">
 
-                        Products
-
+                    <h1 className="text-5xl md:text-6xl font-black leading-tight">
+                        Our Products
                     </h1>
 
-                    <p className="mt-5 text-green-100 text-lg">
-
-                        Premium Glass, Aluminum and Steel Products.
-
+                    <p className="mt-5 max-w-2xl text-lg md:text-xl text-green-100 leading-relaxed">
+                        Premium Glass, Aluminum, and Steel products designed for
+                        durability, safety, and modern architectural excellence.
                     </p>
+
+                    <div className="mt-8 flex flex-wrap gap-4">
+
+                        <a
+                            href="#product-list"
+                            className="bg-green-500 hover:bg-green-400 text-black font-semibold px-6 py-3 rounded-full transition"
+                        >
+                            Browse Products
+                        </a>
+
+                        <a
+                            href="/contact"
+                            className="border border-white/30 hover:border-white hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-full transition"
+                        >
+                            Request a Quote
+                        </a>
+
+                    </div>
 
                 </div>
 
             </section>
 
-            <AnimatedSection className="py-20">
+            {/* Products Grid */}
+            <AnimatedSection className="py-20 bg-slate-50">
 
-                <div className="max-w-7xl mx-auto px-6">
+                <div
+                    id="product-list"
+                    className="max-w-7xl mx-auto px-6"
+                >
+
+                    <div className="text-center mb-14">
+
+                        <h2 className="text-3xl md:text-4xl font-black text-slate-900">
+                            Featured Products
+                        </h2>
+
+                        <p className="mt-4 text-slate-600 max-w-2xl mx-auto">
+                            Explore our range of high-quality steel, aluminum, and
+                            glass solutions for residential, commercial, and industrial
+                            projects.
+                        </p>
+
+                    </div>
 
                     <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
 
-                        {products.map(product => (
+                        {products.map((product) => (
 
                             <ProductCard
-
                                 key={product.id}
-
                                 product={product}
-
                             />
 
                         ))}
@@ -55,7 +96,6 @@ function Products() {
             </AnimatedSection>
 
             <Footer />
-
         </>
     );
 }

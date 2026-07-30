@@ -21,7 +21,7 @@ function Footer() {
 
           <h2 className="text-3xl font-black text-green-500">
 
-            GreenLine
+            RKL Enterprises
 
           </h2>
 
@@ -234,13 +234,7 @@ function Footer() {
 
           <p className="text-gray-500">
 
-            © 2026 GreenLine. All Rights Reserved.
-
-          </p>
-
-          <p className="text-gray-500 mt-4 md:mt-0">
-
-            Designed & Developed by GreenLine
+            © 2026 RKL. All Rights Reserved.
 
           </p>
 
